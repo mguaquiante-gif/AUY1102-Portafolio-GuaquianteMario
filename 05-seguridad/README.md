@@ -13,7 +13,9 @@ Por último exploré `needs` (un error de lint dejó el análisis de seguridad e
 
 ## Cómic
 
-<!-- Agregar el cómic en comic/ -->
+**El villano en el código**: 7 viñetas en estilo manga. El error es real: el endpoint con XSS que CodeQL detectó y que el ruleset bloqueó, más el primer ruleset con umbral *High or higher*, que cambié a *All*.
+
+![Cómic: El villano en el código](comic/comic-seguridad.png)
 
 ## Evidencias
 
