@@ -1,0 +1,3 @@
+run_id,sha,commit_at,deployed_at,failed,recovery_of,run_url
+47964506157,0ee9788b52b41b14029a36b8f0ae4de1ed803b49,2026-12-07T22:40:12-03:00,2026-12-08T01:40:45+00:00,0,,https://github.com/mguaquiante-gif/AUY1102-DORA/actions/runs/47964506157
+47965330855,a6482384afae0e1b8626d8f30453b044d98d66bb,2026-12-07T22:46:06-03:00,2026-12-08T01:46:33+00:00,0,,https://github.com/mguaquiante-gif/AUY1102-DORA/actions/runs/47965330855
