@@ -13,7 +13,9 @@ Así comprobé que el CI funciona como un guardia automático: ningún cambio ro
 
 ## Cómic
 
-<!-- Agregar el cómic en comic/ -->
+**El guardia automático**: 7 viñetas en estilo manga. El error del cómic es real: la ejecución en rojo de `test_sumar` y el segundo error, cuando corregí `restar` en vez de `sumar`.
+
+![Cómic: El guardia automático](comic/comic-pipeline-github-actions.png)
 
 ## Evidencias
 
