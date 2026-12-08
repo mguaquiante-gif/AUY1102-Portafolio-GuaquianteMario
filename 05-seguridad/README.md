@@ -17,6 +17,15 @@ Por último exploré `needs` (un error de lint dejó el análisis de seguridad e
 
 ## Evidencias
 
+### Alertas encontradas
+
+| Archivo | Qué muestra |
+|---|---|
+| [`00a-fork-forked-from.png`](evidencias/00a-fork-forked-from.png) | El fork en mi cuenta (*forked from* el repositorio del curso) |
+| [`00b-overview-enabled.png`](evidencias/00b-overview-enabled.png) | Dependabot alerts, Code scanning alerts y Secret scanning alerts en *Enabled* |
+| [`00c-dependabot-79-alertas.png`](evidencias/00c-dependabot-79-alertas.png) | 79 alertas abiertas de Dependabot, entre ellas inyecciones críticas en `handlebars` y `cross-spawn` |
+| [`00d-code-scanning-2-alertas.png`](evidencias/00d-code-scanning-2-alertas.png) | Las 2 alertas de CodeQL en master: Code injection (Critical) y Clear-text logging (High) |
+
 ### La alerta y su corrección
 
 | Archivo | Qué muestra |
