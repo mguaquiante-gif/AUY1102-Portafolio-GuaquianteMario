@@ -40,4 +40,10 @@ Después publicamos la versión 2 en la rama `feature/version-2`, introdujimos u
 
 ### Capturas
 
-<!-- Pendiente: capturas del historial de Actions, de una ejecución fallida, de una en verde, del PR #1 y del sitio publicado -->
+| Captura | Qué muestra |
+|---|---|
+| [`01-actions-historial-rojo-y-verde`](evidencias/capturas/01-actions-historial-rojo-y-verde.png) | Las 7 ejecuciones: las dos fallidas del inicio y las siguientes en verde |
+| [`02-ejecucion-roja-yaml-invalido`](evidencias/capturas/02-ejecucion-roja-yaml-invalido.png) | El error: *Invalid workflow file*, `Unexpected value 'despliegue'` en la línea 56 |
+| [`03-ejecucion-verde-despliegue-dora`](evidencias/capturas/03-ejecucion-verde-despliegue-dora.png) | Pruebas y CodeQL en verde, el despliegue después y el registro DORA de la publicación |
+| [`04-pr-1-merged`](evidencias/capturas/04-pr-1-merged.png) | El PR #1 fusionado, con sus 3 commits y los checks aprobados |
+| [`05-sitio-publicado-version-2`](evidencias/capturas/05-sitio-publicado-version-2.png) | El sitio en GitHub Pages con la versión 2 y la reserva confirmada |
