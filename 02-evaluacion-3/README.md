@@ -12,7 +12,9 @@ Después publicamos la versión 2 en la rama `feature/version-2`, introdujimos u
 
 ## Cómic
 
-<!-- Agregar el cómic en comic/ -->
+**El despliegue que no arrancaba**: 7 viñetas en estilo manga. El error es real: la clave `despliegue:` repetida dejó el YAML inválido y las dos primeras ejecuciones fallaron sin correr ningún job.
+
+![Cómic: El despliegue que no arrancaba](comic/comic-evaluacion-3.png)
 
 ## Evidencias
 
