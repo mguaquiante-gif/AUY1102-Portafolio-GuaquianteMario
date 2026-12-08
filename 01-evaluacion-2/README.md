@@ -15,7 +15,9 @@ Sin estas pruebas, un ISBN válido terminado en 0 se habría rechazado en produc
 
 ## Cómic
 
-<!-- Agregar el cómic en comic/ -->
+**El ISBN que terminaba en cero**: 7 viñetas en estilo manga. El error es real: `validar_isbn13` rechazaba los ISBN válidos con dígito verificador 0, porque el cálculo daba 10 en vez de 0. Se corrigió aplicando módulo 10 al final.
+
+![Cómic: El ISBN que terminaba en cero](comic/comic-evaluacion-2.png)
 
 ## Evidencias
 
