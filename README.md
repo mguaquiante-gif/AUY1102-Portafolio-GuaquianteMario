@@ -41,4 +41,9 @@ AUY1102-Portafolio-GuaquianteMario/
 
 ## Uso de inteligencia artificial
 
-<!-- Completar antes de entregar: indicar qué herramienta se usó y para qué (por ejemplo, ilustraciones de los personajes o apoyo en la redacción). Las capturas de pantalla son reales. -->
+Usé **Claude** (Anthropic), un asistente de inteligencia artificial, para:
+
+- **Ilustrar los cómics.** Los personajes, el estilo manga y la diagramación de las viñetas se generaron con IA a partir del guion de cada práctica.
+- **Redactar y ordenar.** La IA me ayudó a escribir los README y a organizar el repositorio: ramas, commits y pull requests.
+
+Las capturas de pantalla, el código, las ejecuciones de GitHub Actions y los resultados son reales. Vienen de mis repositorios y de los que trabajé en pareja con Juan Pablo Carvajal. Los errores que muestra cada cómic ocurrieron de verdad durante las prácticas.
