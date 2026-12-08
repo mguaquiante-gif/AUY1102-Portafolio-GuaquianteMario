@@ -24,7 +24,9 @@ Cálculo, interpretación, acción de mejora y respuestas: [`metricas-dora.md`](
 
 ## Cómic
 
-<!-- Agregar el cómic en comic/ -->
+**El marcador del equipo**: 7 viñetas en estilo manga. El error del cómic es real: la ventana del informe tenía que ir en UTC, porque los commits del 7 de diciembre en Chile ya eran del 8 en UTC.
+
+![Cómic: El marcador del equipo](comic/comic-metricas-dora.png)
 
 ## Evidencias
 
